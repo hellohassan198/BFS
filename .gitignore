@@ -1,0 +1,17 @@
+# Ignore system files
+.DS_Store
+
+# Ignore environment files
+.env
+
+# Ignore vendor dependencies (if any)
+/vendor/
+
+# Ignore node_modules (if any)
+node_modules/
+
+# Ignore log files
+*.log
+
+# Ignore IDE settings
+.vscode/
